@@ -1,0 +1,997 @@
+[
+  {
+    "name": "Polres Jepara (Humas Polri)",
+    "url": "https://humas.polri.go.id/news/all?search=Polres+Jepara",
+    "type": "spa_generic",
+    "link_selector": "a[href*='/news/'], a[href*='/berita/']",
+    "city_byline": "JEPARA",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Jepara",
+      "Kabar Kepolisian",
+      "Polri"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Jepara",
+    "url": "https://berita.jepara.go.id/wp-json/wp/v2/posts",
+    "type": "wp_json",
+    "city_byline": "JEPARA",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Jepara",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Jawa Tengah",
+    "url": "https://jatengprov.go.id/news/",
+    "type": "spa_generic",
+    "link_selector": "a[href*='/publik/'], a[href*='/berita/']",
+    "city_byline": "SEMARANG",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "PPID Pemprov Jawa Tengah",
+    "url": "https://ppid.jatengprov.go.id/wp-json/wp/v2/posts",
+    "type": "wp_json",
+    "city_byline": "SEMARANG",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Sleman",
+    "url": "https://slemankab.go.id/wp-json/wp/v2/posts",
+    "type": "wp_json",
+    "city_byline": "SLEMAN",
+    "default_labels": [
+      "Daerah",
+      "Yogyakarta",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Kudus",
+    "url": "https://kuduskab.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "KUDUS",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Banyuwangi",
+    "url": "https://banyuwangikab.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "BANYUWANGI",
+    "default_labels": [
+      "Daerah",
+      "Jawa Timur",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkot Bandung",
+    "url": "https://www.bandung.go.id/news",
+    "type": "html_generic",
+    "link_selector": "a[href*='/news/']",
+    "city_byline": "BANDUNG",
+    "default_labels": [
+      "Daerah",
+      "Jawa Barat",
+      "Pemerintahan"
+    ],
+    "enabled": false
+  },
+  {
+    "name": "Pemprov Jawa Barat",
+    "url": "https://jabarprov.go.id/berita",
+    "type": "spa_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "BANDUNG",
+    "default_labels": [
+      "Daerah",
+      "Jawa Barat",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Bali",
+    "url": "https://www.baliprov.go.id/web/berita-terkini",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita']",
+    "city_byline": "DENPASAR",
+    "default_labels": [
+      "Daerah",
+      "Bali",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Banten",
+    "url": "https://bantenprov.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "SERANG",
+    "default_labels": [
+      "Daerah",
+      "Banten",
+      "Pemerintahan"
+    ],
+    "enabled": false
+  },
+  {
+    "name": "Divisi Humas Polri",
+    "url": "https://humas.polri.go.id/news/all",
+    "type": "spa_generic",
+    "link_selector": "a[href*='/news/'], a[href*='/berita/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Kabar Kepolisian",
+      "Polri"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Sekretariat Presiden RI",
+    "url": "https://presidenri.go.id/",
+    "type": "spa_generic",
+    "link_selector": "a[href*='/berita-']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Presiden"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Sekretariat Negara RI",
+    "url": "https://www.setneg.go.id/listcontent/listberita/berita_presiden_dan_pemerintah",
+    "type": "html_generic",
+    "link_selector": "a[href*='/baca/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Presiden"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Komdigi RI",
+    "url": "https://www.komdigi.go.id/berita/siaran-pers",
+    "type": "spa_generic",
+    "link_selector": "a[href*='/berita/siaran-pers/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Teknologi"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Keuangan RI",
+    "url": "https://www.kemenkeu.go.id/informasi-publik/publikasi/berita-utama",
+    "type": "spa_generic",
+    "link_selector": "a[href*='/berita-utama/'], a[href*='/publikasi/berita/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Ekonomi"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Ketenagakerjaan RI",
+    "url": "https://kemnaker.go.id/news/latest/all",
+    "type": "spa_kemnaker",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Ketenagakerjaan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian ESDM RI",
+    "url": "https://www.esdm.go.id/id/media-center/arsip-berita",
+    "type": "html_esdm",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Energi"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Sumatera Utara",
+    "url": "https://sumutprov.go.id/artikel",
+    "type": "html_generic",
+    "link_selector": "a[href*='/artikel/']",
+    "city_byline": "MEDAN",
+    "default_labels": [
+      "Daerah",
+      "Sumatera Utara",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Sulawesi Selatan",
+    "url": "https://sulselprov.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "MAKASSAR",
+    "default_labels": [
+      "Daerah",
+      "Sulawesi Selatan",
+      "Pemerintahan"
+    ],
+    "enabled": false
+  },
+  {
+    "name": "Pemkot Surabaya",
+    "url": "https://www.surabaya.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "SURABAYA",
+    "default_labels": [
+      "Daerah",
+      "Jawa Timur",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "BMKG RI",
+    "url": "https://www.bmkg.go.id/berita/utama",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Cuaca & Kebencanaan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Perdagangan RI (Ditjen PDN)",
+    "url": "https://ditjenpdn.kemendag.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Ekonomi"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Dalam Negeri RI",
+    "url": "https://www.kemendagri.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Kemendagri"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Pekerjaan Umum (PU)",
+    "url": "https://sahabat.pu.go.id/eppid/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Infrastruktur",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Perhubungan (Ditjen Hubud)",
+    "url": "https://hubud.kemenhub.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Transportasi",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kemenko PMK RI",
+    "url": "https://www.kemenkopmk.go.id/kolom/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/kolom/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Sosial"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Agama RI (Siaran Pers)",
+    "url": "https://kemenag.go.id/tag/siaran-pers",
+    "type": "html_generic",
+    "link_selector": "a[href*='/nasional/'], a[href*='/pers-rilis/'], a[href*='/berita/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Keagamaan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Jawa Timur (Diskominfo)",
+    "url": "https://kominfo.jatimprov.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "SURABAYA",
+    "default_labels": [
+      "Daerah",
+      "Jawa Timur",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemda DIY (Jogjaprov)",
+    "url": "https://www.jogjaprov.go.id/berita/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "YOGYAKARTA",
+    "default_labels": [
+      "Daerah",
+      "Yogyakarta",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Sumatera Selatan",
+    "url": "https://sumselprov.go.id/page/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/detail/']",
+    "city_byline": "PALEMBANG",
+    "default_labels": [
+      "Daerah",
+      "Sumatera Selatan",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Riau (Media Center)",
+    "url": "https://www.riau.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='mediacenter.riau.go.id']",
+    "city_byline": "PEKANBARU",
+    "default_labels": [
+      "Daerah",
+      "Riau",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Kendal",
+    "url": "https://www.kendalkab.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "KENDAL",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Kendal",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Rembang",
+    "url": "https://rembangkab.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/202']",
+    "city_byline": "REMBANG",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Rembang",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Grobogan",
+    "url": "https://grobogan.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/artikel/']",
+    "city_byline": "GROBOGAN",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Grobogan",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Pati",
+    "url": "https://patikab.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/artikel/']",
+    "city_byline": "PATI",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Pati",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Demak",
+    "url": "https://demakkab.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/artikel/']",
+    "city_byline": "DEMAK",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Demak",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Boyolali",
+    "url": "http://boyolali.go.id/news",
+    "type": "html_generic",
+    "link_selector": "a[href*='/news/'], a[href*='/berita/']",
+    "city_byline": "BOYOLALI",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Boyolali",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Jember (Diskominfo)",
+    "url": "https://diskominfo.jemberkab.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "JEMBER",
+    "default_labels": [
+      "Daerah",
+      "Jawa Timur",
+      "Jember",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkot Malang",
+    "url": "https://malangkota.go.id/berita-dan-media/",
+    "type": "html_generic",
+    "city_byline": "MALANG",
+    "default_labels": [
+      "Daerah",
+      "Jawa Timur",
+      "Malang",
+      "Pemerintahan"
+    ],
+    "enabled": true,
+    "link_selector": "a[href*='malangkota.go.id/'], article a, h2 a, h3 a"
+  },
+  {
+    "name": "Pemkot Bekasi",
+    "url": "https://bekasikota.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "BEKASI",
+    "default_labels": [
+      "Daerah",
+      "Jawa Barat",
+      "Bekasi",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Pesisir Selatan",
+    "url": "https://pesisirselatankab.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "PESISIR SELATAN",
+    "default_labels": [
+      "Daerah",
+      "Sumatera Barat",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Berita Jakarta (Pemprov DKI)",
+    "url": "https://m.beritajakarta.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/read/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Daerah",
+      "DKI Jakarta",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "PPID DKI Jakarta",
+    "url": "https://ppid.jakarta.go.id/berita-jakarta",
+    "type": "html_generic",
+    "link_selector": "a[href*='beritajakarta'], a[href*='/berita']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Daerah",
+      "DKI Jakarta",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkot Depok",
+    "url": "https://berita.depok.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='berita.depok.go.id/']",
+    "city_byline": "DEPOK",
+    "default_labels": [
+      "Daerah",
+      "Jawa Barat",
+      "Depok",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kudus News (Pemkab Kudus)",
+    "url": "https://kudusnews.kuduskab.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/news/'], a[href*='/berita/'], a[href*='/detail/']",
+    "city_byline": "KUDUS",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Kudus",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Cilacap",
+    "url": "https://cilacapkab.go.id/berita/",
+    "type": "html_generic",
+    "city_byline": "CILACAP",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Cilacap",
+      "Pemerintahan"
+    ],
+    "enabled": true,
+    "link_selector": "article a, .post a, h2 a, h3 a"
+  },
+  {
+    "name": "Pemkab Sidoarjo",
+    "url": "https://sidoarjokab.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "SIDOARJO",
+    "default_labels": [
+      "Daerah",
+      "Jawa Timur",
+      "Sidoarjo",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Pasuruan",
+    "url": "https://www.pasuruankab.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "PASURUAN",
+    "default_labels": [
+      "Daerah",
+      "Jawa Timur",
+      "Pasuruan",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Kep. Bangka Belitung",
+    "url": "https://www.babelprov.go.id/berita/all",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/content/']",
+    "city_byline": "PANGKALPINANG",
+    "default_labels": [
+      "Daerah",
+      "Bangka Belitung",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Bengkulu",
+    "url": "https://bengkuluprov.go.id/wp-json/wp/v2/posts",
+    "type": "wp_json",
+    "city_byline": "BENGKULU",
+    "default_labels": [
+      "Daerah",
+      "Bengkulu",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Kalimantan Tengah",
+    "url": "https://www.kalteng.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "PALANGKA RAYA",
+    "default_labels": [
+      "Daerah",
+      "Kalimantan Tengah",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Sulawesi Barat",
+    "url": "https://sulbarprov.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/post/']",
+    "city_byline": "MAMUJU",
+    "default_labels": [
+      "Daerah",
+      "Sulawesi Barat",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Maluku Utara",
+    "url": "https://malutprov.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "SOFIFI",
+    "default_labels": [
+      "Daerah",
+      "Maluku Utara",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kemendikdasmen RI (Siaran Pers)",
+    "url": "https://www.kemendikdasmen.go.id/Siaran%20Pers",
+    "type": "html_generic",
+    "link_selector": "a[href*='/siaran-pers/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pendidikan",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Kelautan dan Perikanan (KKP)",
+    "url": "https://www.kkp.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/artikel/'], a[href*='/berita/'], a[href*='/siaran-pers/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Kelautan",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "KPK RI",
+    "url": "https://www.kpk.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Hukum",
+      "KPK"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Bank Indonesia (Siaran Pers)",
+    "url": "https://www.bi.go.id/id/publikasi/ruang-media",
+    "type": "html_generic",
+    "link_selector": "a[href*='/ruang-media/news-release/'], a[href*='/Pages/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Ekonomi",
+      "Bank Indonesia"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Sekretariat Kabinet RI",
+    "url": "https://setkab.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='setkab.go.id/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pemerintahan",
+      "Setkab"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Purbalingga",
+    "url": "https://www.purbalinggakab.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/artikel/'], a[href*='/read/']",
+    "city_byline": "PURBALINGGA",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Purbalingga",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Batang (Berita Batang)",
+    "url": "https://berita.batangkab.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/detail/']",
+    "city_byline": "BATANG",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Batang",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Klaten",
+    "url": "https://klaten.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "KLATEN",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Klaten",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkot Surakarta",
+    "url": "https://surakarta.go.id/semua-berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/detail-berita/']",
+    "city_byline": "SURAKARTA",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Solo",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkot Semarang",
+    "url": "https://semarangkota.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/p/']",
+    "city_byline": "SEMARANG",
+    "default_labels": [
+      "Daerah",
+      "Jawa Tengah",
+      "Semarang",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Bogor",
+    "url": "https://bogorkab.go.id/berita/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "BOGOR",
+    "default_labels": [
+      "Daerah",
+      "Jawa Barat",
+      "Bogor",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Garut",
+    "url": "https://www.garutkab.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "GARUT",
+    "default_labels": [
+      "Daerah",
+      "Jawa Barat",
+      "Garut",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkab Gresik",
+    "url": "https://gresikkab.go.id/",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "GRESIK",
+    "default_labels": [
+      "Daerah",
+      "Jawa Timur",
+      "Gresik",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemerintahan Aceh",
+    "url": "https://acehprov.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "BANDA ACEH",
+    "default_labels": [
+      "Daerah",
+      "Aceh",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemprov Kalimantan Timur",
+    "url": "https://kaltimprov.go.id/berita",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/']",
+    "city_byline": "SAMARINDA",
+    "default_labels": [
+      "Daerah",
+      "Kalimantan Timur",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Pemkot Makassar",
+    "url": "https://makassarkota.go.id/berita/",
+    "type": "html_generic",
+    "city_byline": "MAKASSAR",
+    "default_labels": [
+      "Daerah",
+      "Sulawesi Selatan",
+      "Makassar",
+      "Pemerintahan"
+    ],
+    "enabled": true,
+    "link_selector": "a[href*='/berita/mkskota-'], article a, h2 a, h3 a"
+  },
+  {
+    "name": "Kementerian Kesehatan RI",
+    "url": "https://kemkes.go.id/id/category/rilis-berita/6",
+    "type": "html_generic",
+    "link_selector": "a[href*='/rilis-berita/'], a[href*='/id/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Kesehatan",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Kementerian Pariwisata RI",
+    "url": "https://kemenpar.go.id/industri-parekraf",
+    "type": "html_generic",
+    "link_selector": "a[href*='/berita/'], a[href*='/siaran-pers/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Pariwisata",
+      "Pemerintahan"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Komnas Perempuan (Siaran Pers)",
+    "url": "https://komnasperempuan.go.id/siaran-pers?page=1",
+    "type": "html_generic",
+    "link_selector": "a[href*='/siaran-pers-detail/'], a[href*='/siaran-pers/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Sosial",
+      "Hukum"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Otoritas Jasa Keuangan (OJK)",
+    "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/default.aspx",
+    "type": "html_generic",
+    "link_selector": "a[href*='/siaran-pers/Pages/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Ekonomi",
+      "OJK"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Badan Pusat Statistik (BPS RI)",
+    "url": "https://www.bps.go.id/id/news",
+    "type": "html_generic",
+    "link_selector": "a[href*='/id/news/'], a[href*='/id/pressrelease/']",
+    "city_byline": "JAKARTA",
+    "default_labels": [
+      "Nasional",
+      "Ekonomi",
+      "BPS"
+    ],
+    "enabled": true
+  }
+]

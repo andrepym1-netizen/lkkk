@@ -700,7 +700,7 @@ def scrape_spa_kemnaker(source: dict) -> List[NewsArticle]:
                     continue
 
                 body_text = _extract_article_body(art_soup, title)
-                if len(body_text) < 120:
+                if len(body_text) < 250 or _is_listing_or_truncated_body(body_text):
                     continue
 
                 raw_imgs = _extract_image_urls(art_soup, "https://kemnaker.go.id")
@@ -776,7 +776,7 @@ def scrape_spa_generic(source: dict) -> List[NewsArticle]:
                     continue
 
                 body_text = _extract_article_body(art_soup, title)
-                if len(body_text) < 120:
+                if len(body_text) < 250 or _is_listing_or_truncated_body(body_text):
                     continue
 
                 raw_imgs = _extract_image_urls(art_soup, article_url)
@@ -853,7 +853,7 @@ def scrape_html_esdm(source: dict) -> List[NewsArticle]:
                     continue
 
                 body_text = _extract_article_body(art_soup, title)
-                if len(body_text) < 120:
+                if len(body_text) < 250 or _is_listing_or_truncated_body(body_text):
                     continue
 
                 raw_imgs = _extract_image_urls(art_soup, "https://www.esdm.go.id")
